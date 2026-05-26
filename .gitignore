@@ -1,0 +1,14 @@
+# Runtime bridge logs
+*.log
+*.log.*
+*.gz
+
+# Volatile bridge queues and archives (contain private conversational content)
+inbox/
+outbox/
+archive/
+discussions/
+responses/
+
+# Local notification state
+.phoenix_notify
